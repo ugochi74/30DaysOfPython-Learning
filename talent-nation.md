@@ -1,5 +1,5 @@
 LESSON OVERVIEW
-Let me tell you something that might sound harsh: your users will break your program. They won't mean to do it, but they will. They'll type letters instead of numbers. They'll add commas where they shouldn't. They'll try to convert "hello" to an integer. And when they do, your program will crash.
+Let me tell you something that might sound harsh: your users will break your program. They won't mean to do it, but they will. They'll type letters instead of numbers. They'll try to convert "hello" to an integer. And when they do, your program will crash.
 
 But here's the thing: you can prevent it. And this is what separates a beginner's program from a professional one: the ability to handle errors gracefully.
 
