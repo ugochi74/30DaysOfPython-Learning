@@ -1,35 +1,5 @@
 
 
-Talent Nation
-Overview
-Dashboard
-Learning
-Learn
-Arena
-Progress
-Missions
-Inspections
-Gates
-Leaderboard
-Achievements
-Community
-Academy Square
-Account
-Notifications
-Profile
-Sign out
-Wed, Sep 2, 4:24 PM GMT+1
-1d streak
-CO
-Back to Dashboard
-Back to topic
-Lesson 2: Introduction to Python (Why Python)
-LESSON 2.1: INTRODUCTION TO PYTHON (WHY PYTHON)
-Lesson 1 of 6
-1 min read
-
-You can move on now.
-
 The next button is unlocked. The linked drill is now available too.
 Welcome & Overview
 
