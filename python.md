@@ -1,8 +1,5 @@
 
 
-Welcome & Overview
-In the previous lesson, we learned that programming is about giving a computer clear instructions to solve a problem.
-
 Now we need to answer a simple question: What do we use to give those instructions?
 
 We use a programming language. Python is one of those languages.
